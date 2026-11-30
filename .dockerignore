@@ -1,0 +1,6 @@
+**/.vercel
+**/target
+**/.git
+**/.env*
+**/node_modules
+.local

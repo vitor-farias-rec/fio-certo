@@ -1,0 +1,593 @@
+{
+  "acesso-boas-vindas": {
+    "name": "Acesso — Boas-vindas",
+    "width": 402,
+    "height": 870,
+    "links": [
+      {
+        "node": "235:3836",
+        "label": "actions",
+        "to": "acesso-entrar"
+      }
+    ]
+  },
+  "acesso-entrar": {
+    "name": "Acesso — Entrar",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:3868",
+        "label": "btn-entrar",
+        "to": "acesso-escolher-perfil"
+      }
+    ]
+  },
+  "faccao-inicio": {
+    "name": "Facção — Início",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:3918",
+        "label": "Área do ícone — Lotes",
+        "to": "faccao-detalhes-do-lote-lt-024"
+      },
+      {
+        "node": "235:3921",
+        "label": "Área do ícone — Entregas",
+        "to": "faccao-atualizar-producao"
+      },
+      {
+        "node": "235:3924",
+        "label": "Área do ícone — Ganhos",
+        "to": "faccao-entregas-e-ganhos"
+      },
+      {
+        "node": "235:3927",
+        "label": "Ícone — Perfil",
+        "to": "faccao-meu-perfil"
+      }
+    ]
+  },
+  "lojista-catalogo": {
+    "name": "Lojista — Catálogo",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:3973",
+        "label": "Área do ícone — Carrinho",
+        "to": "lojista-carrinho"
+      },
+      {
+        "node": "235:3979",
+        "label": "Área do ícone — Pedidos",
+        "to": "lojista-rastrear-pedido"
+      },
+      {
+        "node": "235:3985",
+        "label": "Área do ícone — Pagamentos",
+        "to": "lojista-pagamentos"
+      },
+      {
+        "node": "235:3990",
+        "label": "Ícone — Perfil",
+        "to": "lojista-meu-perfil"
+      }
+    ]
+  },
+  "lojista-carrinho": {
+    "name": "Lojista — Carrinho",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4036",
+        "label": "Área do ícone — Catálogo",
+        "to": "lojista-catalogo"
+      },
+      {
+        "node": "235:4047",
+        "label": "Área do ícone — Pedidos",
+        "to": "lojista-rastrear-pedido"
+      },
+      {
+        "node": "235:4053",
+        "label": "Área do ícone — Pagamentos",
+        "to": "lojista-pagamentos"
+      },
+      {
+        "node": "235:4058",
+        "label": "Ícone — Perfil",
+        "to": "lojista-meu-perfil"
+      }
+    ]
+  },
+  "lojista-rastrear-pedido": {
+    "name": "Lojista — Rastrear pedido",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4105",
+        "label": "Área do ícone — Catálogo",
+        "to": "lojista-catalogo"
+      },
+      {
+        "node": "235:4109",
+        "label": "Área do ícone — Carrinho",
+        "to": "lojista-carrinho"
+      },
+      {
+        "node": "235:4122",
+        "label": "Área do ícone — Pagamentos",
+        "to": "lojista-pagamentos"
+      },
+      {
+        "node": "235:4127",
+        "label": "Ícone — Perfil",
+        "to": "lojista-meu-perfil"
+      }
+    ]
+  },
+  "lojista-pagamentos": {
+    "name": "Lojista — Pagamentos",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4163",
+        "label": "Área do ícone — Catálogo",
+        "to": "lojista-catalogo"
+      },
+      {
+        "node": "235:4167",
+        "label": "Área do ícone — Carrinho",
+        "to": "lojista-carrinho"
+      },
+      {
+        "node": "235:4173",
+        "label": "Área do ícone — Pedidos",
+        "to": "lojista-rastrear-pedido"
+      },
+      {
+        "node": "235:4185",
+        "label": "Ícone — Perfil",
+        "to": "lojista-meu-perfil"
+      }
+    ]
+  },
+  "representante-painel-de-vendas": {
+    "name": "Representante — Painel de vendas",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4234",
+        "label": "Área do ícone — Clientes",
+        "to": "representante-clientes-e-parceiros"
+      },
+      {
+        "node": "235:4239",
+        "label": "Área do ícone — Pedidos",
+        "to": "representante-montar-pedido"
+      },
+      {
+        "node": "235:4245",
+        "label": "Área do ícone — Vendas",
+        "to": "representante-vendas-e-comissoes"
+      },
+      {
+        "node": "235:4250",
+        "label": "Ícone — Perfil",
+        "to": "representante-meu-perfil"
+      }
+    ]
+  },
+  "representante-clientes-e-parceiros": {
+    "name": "Representante — Clientes e parceiros",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4299",
+        "label": "Área do ícone — Painel",
+        "to": "representante-painel-de-vendas"
+      },
+      {
+        "node": "235:4312",
+        "label": "Área do ícone — Pedidos",
+        "to": "representante-montar-pedido"
+      },
+      {
+        "node": "235:4318",
+        "label": "Área do ícone — Vendas",
+        "to": "representante-vendas-e-comissoes"
+      },
+      {
+        "node": "235:4323",
+        "label": "Ícone — Perfil",
+        "to": "representante-meu-perfil"
+      }
+    ]
+  },
+  "representante-montar-pedido": {
+    "name": "Representante — Montar pedido",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4359",
+        "label": "Área do ícone — Painel",
+        "to": "representante-painel-de-vendas"
+      },
+      {
+        "node": "235:4366",
+        "label": "Área do ícone — Clientes",
+        "to": "representante-clientes-e-parceiros"
+      },
+      {
+        "node": "235:4378",
+        "label": "Área do ícone — Vendas",
+        "to": "representante-vendas-e-comissoes"
+      },
+      {
+        "node": "235:4383",
+        "label": "Ícone — Perfil",
+        "to": "representante-meu-perfil"
+      }
+    ]
+  },
+  "representante-vendas-e-comissoes": {
+    "name": "Representante — Vendas e comissões",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4428",
+        "label": "Área do ícone — Painel",
+        "to": "representante-painel-de-vendas"
+      },
+      {
+        "node": "235:4435",
+        "label": "Área do ícone — Clientes",
+        "to": "representante-clientes-e-parceiros"
+      },
+      {
+        "node": "235:4440",
+        "label": "Área do ícone — Pedidos",
+        "to": "representante-montar-pedido"
+      },
+      {
+        "node": "235:4452",
+        "label": "Ícone — Perfil",
+        "to": "representante-meu-perfil"
+      }
+    ]
+  },
+  "atacadista-visao-do-negocio": {
+    "name": "Atacadista — Visão do negócio",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4497",
+        "label": "Ícone — Pedidos",
+        "to": "atacadista-aprovar-pedido"
+      },
+      {
+        "node": "235:4502",
+        "label": "Ícone — Produção",
+        "to": "atacadista-distribuir-producao"
+      },
+      {
+        "node": "235:4506",
+        "label": "Ícone — Gestão",
+        "to": "atacadista-catalogo-e-financeiro"
+      },
+      {
+        "node": "235:4510",
+        "label": "Ícone — Perfil",
+        "to": "atacadista-meu-perfil"
+      }
+    ]
+  },
+  "atacadista-aprovar-pedido": {
+    "name": "Atacadista — Aprovar pedido",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4540",
+        "label": "Ícone — Painel",
+        "to": "atacadista-visao-do-negocio"
+      },
+      {
+        "node": "235:4551",
+        "label": "Ícone — Produção",
+        "to": "atacadista-distribuir-producao"
+      },
+      {
+        "node": "235:4555",
+        "label": "Ícone — Gestão",
+        "to": "atacadista-catalogo-e-financeiro"
+      },
+      {
+        "node": "235:4559",
+        "label": "Ícone — Perfil",
+        "to": "atacadista-meu-perfil"
+      }
+    ]
+  },
+  "atacadista-distribuir-producao": {
+    "name": "Atacadista — Distribuir produção",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4592",
+        "label": "Ícone — Painel",
+        "to": "atacadista-visao-do-negocio"
+      },
+      {
+        "node": "235:4598",
+        "label": "Ícone — Pedidos",
+        "to": "atacadista-aprovar-pedido"
+      },
+      {
+        "node": "235:4607",
+        "label": "Ícone — Gestão",
+        "to": "atacadista-catalogo-e-financeiro"
+      },
+      {
+        "node": "235:4611",
+        "label": "Ícone — Perfil",
+        "to": "atacadista-meu-perfil"
+      }
+    ]
+  },
+  "atacadista-catalogo-e-financeiro": {
+    "name": "Atacadista — Catálogo e financeiro",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4650",
+        "label": "Ícone — Painel",
+        "to": "atacadista-visao-do-negocio"
+      },
+      {
+        "node": "235:4656",
+        "label": "Ícone — Pedidos",
+        "to": "atacadista-aprovar-pedido"
+      },
+      {
+        "node": "235:4661",
+        "label": "Ícone — Produção",
+        "to": "atacadista-distribuir-producao"
+      },
+      {
+        "node": "235:4669",
+        "label": "Ícone — Perfil",
+        "to": "atacadista-meu-perfil"
+      }
+    ]
+  },
+  "faccao-detalhes-do-lote-lt-024": {
+    "name": "Facção — Detalhes do lote LT-024",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4710",
+        "label": "Área do ícone — Início",
+        "to": "faccao-inicio"
+      },
+      {
+        "node": "235:4717",
+        "label": "Área do ícone — Entregas",
+        "to": "faccao-atualizar-producao"
+      },
+      {
+        "node": "235:4720",
+        "label": "Área do ícone — Ganhos",
+        "to": "faccao-entregas-e-ganhos"
+      },
+      {
+        "node": "235:4723",
+        "label": "Ícone — Perfil",
+        "to": "faccao-meu-perfil"
+      }
+    ]
+  },
+  "faccao-atualizar-producao": {
+    "name": "Facção — Atualizar produção",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4769",
+        "label": "Área do ícone — Início",
+        "to": "faccao-inicio"
+      },
+      {
+        "node": "235:4773",
+        "label": "Área do ícone — Lotes",
+        "to": "faccao-detalhes-do-lote-lt-024"
+      },
+      {
+        "node": "235:4779",
+        "label": "Área do ícone — Ganhos",
+        "to": "faccao-entregas-e-ganhos"
+      },
+      {
+        "node": "235:4782",
+        "label": "Ícone — Perfil",
+        "to": "faccao-meu-perfil"
+      }
+    ]
+  },
+  "faccao-entregas-e-ganhos": {
+    "name": "Facção — Entregas e ganhos",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4828",
+        "label": "Área do ícone — Início",
+        "to": "faccao-inicio"
+      },
+      {
+        "node": "235:4831",
+        "label": "Área do ícone — Lotes",
+        "to": "faccao-detalhes-do-lote-lt-024"
+      },
+      {
+        "node": "235:4835",
+        "label": "Área do ícone — Entregas",
+        "to": "faccao-atualizar-producao"
+      },
+      {
+        "node": "235:4841",
+        "label": "Ícone — Perfil",
+        "to": "faccao-meu-perfil"
+      }
+    ]
+  },
+  "acesso-escolher-perfil": {
+    "name": "Acesso — Escolher perfil",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4857",
+        "label": "Vector",
+        "to": "faccao-inicio"
+      },
+      {
+        "node": "235:4858",
+        "label": "Vector",
+        "to": "atacadista-visao-do-negocio"
+      },
+      {
+        "node": "235:4859",
+        "label": "Vector",
+        "to": "representante-painel-de-vendas"
+      },
+      {
+        "node": "235:4860",
+        "label": "Vector",
+        "to": "lojista-catalogo"
+      }
+    ]
+  },
+  "faccao-meu-perfil": {
+    "name": "Facção — Meu perfil",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4921",
+        "label": "Área do ícone — Início",
+        "to": "faccao-inicio"
+      },
+      {
+        "node": "235:4924",
+        "label": "Área do ícone — Lotes",
+        "to": "faccao-detalhes-do-lote-lt-024"
+      },
+      {
+        "node": "235:4928",
+        "label": "Área do ícone — Entregas",
+        "to": "faccao-atualizar-producao"
+      },
+      {
+        "node": "235:4931",
+        "label": "Área do ícone — Ganhos",
+        "to": "faccao-entregas-e-ganhos"
+      }
+    ]
+  },
+  "atacadista-meu-perfil": {
+    "name": "Atacadista — Meu perfil",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:4979",
+        "label": "Ícone — Painel",
+        "to": "atacadista-visao-do-negocio"
+      },
+      {
+        "node": "235:4985",
+        "label": "Ícone — Pedidos",
+        "to": "atacadista-aprovar-pedido"
+      },
+      {
+        "node": "235:4990",
+        "label": "Ícone — Produção",
+        "to": "atacadista-distribuir-producao"
+      },
+      {
+        "node": "235:4994",
+        "label": "Ícone — Gestão",
+        "to": "atacadista-catalogo-e-financeiro"
+      }
+    ]
+  },
+  "representante-meu-perfil": {
+    "name": "Representante — Meu perfil",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:5042",
+        "label": "Área do ícone — Painel",
+        "to": "representante-painel-de-vendas"
+      },
+      {
+        "node": "235:5049",
+        "label": "Área do ícone — Clientes",
+        "to": "representante-clientes-e-parceiros"
+      },
+      {
+        "node": "235:5054",
+        "label": "Área do ícone — Pedidos",
+        "to": "representante-montar-pedido"
+      },
+      {
+        "node": "235:5061",
+        "label": "Área do ícone — Vendas",
+        "to": "representante-vendas-e-comissoes"
+      }
+    ]
+  },
+  "lojista-meu-perfil": {
+    "name": "Lojista — Meu perfil",
+    "width": 393,
+    "height": 852,
+    "links": [
+      {
+        "node": "235:5110",
+        "label": "Área do ícone — Catálogo",
+        "to": "lojista-catalogo"
+      },
+      {
+        "node": "235:5114",
+        "label": "Área do ícone — Carrinho",
+        "to": "lojista-carrinho"
+      },
+      {
+        "node": "235:5120",
+        "label": "Área do ícone — Pedidos",
+        "to": "lojista-rastrear-pedido"
+      },
+      {
+        "node": "235:5127",
+        "label": "Área do ícone — Pagamentos",
+        "to": "lojista-pagamentos"
+      }
+    ]
+  }
+}

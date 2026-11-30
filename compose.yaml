@@ -1,0 +1,30 @@
+services:
+  banco:
+    image: mysql:8.4
+    command: ["--log-bin-trust-function-creators=1"]
+    environment:
+      MYSQL_DATABASE: fiocerto
+      MYSQL_USER: fiocerto
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - dados:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "--host=127.0.0.1", "--silent"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      banco:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:mysql://banco:3306/fiocerto?allowPublicKeyRetrieval=true&useSSL=false
+      DB_USER: fiocerto
+      DB_PASSWORD: ${DB_PASSWORD:?Defina DB_PASSWORD}
+      COOKIE_SECURE: "false"
+volumes:
+  dados:
